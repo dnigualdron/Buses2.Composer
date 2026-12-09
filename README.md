@@ -28,7 +28,7 @@ Este sistema se encarga de gestionar los procesos contables de los buses usando 
 
 ## Estructura del proyecto. 
 
-- Buses 2.Auload/
+- Buses 2.Composer/
     - index.php
     - composer.json
     - README.md
