@@ -1,0 +1,19 @@
+{
+    "name": "daniela/citas1.composer",
+    "description": "Ejercicio de automatización con PSR",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Model\\": "src/Model/",
+            "View\\": "src/View/",
+            "Controller\\": "src/Controller/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dni-gualdron",
+            "email": "danielagualdron8@gmail.com"
+        }
+    ],
+    "require": {}
+}
