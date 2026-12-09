@@ -1,4 +1,4 @@
-## Sistema de Buses - POO - MVC - Autoload. 
+## Sistema de Buses - POO - MVC - PSR/Composer. 
 
 <p align="center">
 Este es el Segundo ejercicio del proyecto #7 de Programación Orientada a Objetos. 
